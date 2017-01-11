@@ -34,3 +34,19 @@ Generations of Computers
 1. Large Scale
 1. Very Large
 1. Ultra Large
+
+1965; Gordon Moore - co-founder of Intel:
+He predicted that the Number of transistors that could be put on a single chip would be doubled each year.
+Aka "Moore's Law"
+
+IBM System/360, introduced in 1964, incompatible with previous versions. 
+
+1970 - 1st relatively capacious semiconductor memory, produced by Fairchild
+
+Semiconductor (SSD) vs Core (Magnet/HDD)
+
+1971 Intel developed the 4004, which contained all of the components of a CPU on one chip, which was the creation of the microprocessor.
+
+1972 Intel developed the 8008, which was the first 8-bit microprocessor.
+
+ARM Architecture is used in embedded systems, RISC-based systems on the market. (Reduced instruction set computer).
