@@ -15,3 +15,4 @@ CPU (Central Processing Unit) Major Components
 * Registers - Provides storage internal to the CPU
 * CPU Interconnection - Some mechanism that provides the communication among the control unit,  ALU, and registers.
 
+iCashe is used to store instructions. Instructions stored in memory do not change.
