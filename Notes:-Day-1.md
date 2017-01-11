@@ -16,3 +16,21 @@ CPU (Central Processing Unit) Major Components
 * CPU Interconnection - Some mechanism that provides the communication among the control unit,  ALU, and registers.
 
 iCashe is used to store instructions. Instructions stored in memory do not change.
+
+Accumulator is the register where you make all the operations (multiply, add, etc.) -- it's where you'd send a number, then it'd accumulate another number you send to it, and it'd automatically make the operation.
+
+The slowest action is memory access, all operations (such as multiply, add, etc.) are almost instantaneous.
+
+Registers
+* MBR (Memory Buffer Register)
+* MAR (Memory Address Register)
+* More... but prof. thought this was too complicated so he didn't go over it (?).
+
+Generations of Computers:
+1 Vacuum Tubes
+2 Transisters
+3 Small and Medium scale integration
+4 Large scale integration
+5 Very
+6 Ultra
+
