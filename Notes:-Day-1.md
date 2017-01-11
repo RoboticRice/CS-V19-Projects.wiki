@@ -26,7 +26,7 @@ Registers
 * MAR (Memory Address Register)
 * More... but prof. thought this was too complicated so he didn't go over it (?).
 
-Generations of Computers:
+Generations of Computers
 1. Vacuum Tubes
 1. Transistors
 1. Small and Medium Scale Integration
