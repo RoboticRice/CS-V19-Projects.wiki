@@ -35,4 +35,5 @@ Generations of Computers:
 6. Ultra
 
 1. Vacuum Tubes
-Transistors
+1. Transistors
+1. Small and Medium Scale Integration
