@@ -33,3 +33,6 @@ Generations of Computers:
 4. Large scale integration
 5. Very
 6. Ultra
+
+1. Vacuum Tubes
+Transistors
