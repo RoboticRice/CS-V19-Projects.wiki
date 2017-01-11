@@ -37,3 +37,6 @@ Generations of Computers:
 1. Vacuum Tubes
 1. Transistors
 1. Small and Medium Scale Integration
+1. Large Scale
+1. Very Large
+1. Ultra Large
