@@ -27,10 +27,9 @@ Registers
 * More... but prof. thought this was too complicated so he didn't go over it (?).
 
 Generations of Computers:
-1 Vacuum Tubes
-1 Transistors
-1 Small and Medium scale integration
-1 Large scale integration
-1 Very
-1 Ultra
-
+1. Vacuum Tubes
+2. Transistors
+3. Small and Medium scale integration
+4. Large scale integration
+5. Very
+6. Ultra
