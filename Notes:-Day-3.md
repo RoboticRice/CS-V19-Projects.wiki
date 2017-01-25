@@ -24,5 +24,8 @@ FTP = File Transfer Protocol
 
 SFTP = Secure File Transfer Protocol
 
+
+https://www.element14.com/community/thread/44057/l/how-would-i-program-a-coin-acceptorraspberry-pi?displayFullThread=true
+http://www.instructables.com/id/Make-Money-with-Arduino/
 https://github.com/retropie/retropie-setup/wiki/First-Installation
 http://lifehacker.com/how-to-turn-your-raspberry-pi-into-a-retro-game-console-498561192
