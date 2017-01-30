@@ -1,4 +1,4 @@
-System-on-a-Chip: A single chip that contains all components of a computer (excluding peripherals)
+SoC = System-on-a-Chip: A single chip that contains all components of a computer (excluding peripherals)
 
 GPIO = General Purpose Input/Output
 
